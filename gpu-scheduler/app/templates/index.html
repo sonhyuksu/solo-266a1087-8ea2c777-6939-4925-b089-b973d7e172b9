@@ -31,7 +31,11 @@
       </label>
       <button type="submit">提交排队</button>
     </form>
-    <p class="hint">规则：每个作业必须一次拿齐同一台机器上的卡；作业到时自动还卡并立即重新调度。</p>
+    <p class="hint">
+      规则：每个作业必须一次拿齐同一台机器上的健康卡；作业到时自动还卡并立即重新调度。
+      值班员可逐卡报故障，故障卡立即隔离并停止分配；隔离卡可发起模拟自检，
+      自检通过后恢复供卡。
+    </p>
     <div id="flash" class="flash" hidden></div>
   </section>
 
@@ -59,7 +63,7 @@
       <thead>
       <tr>
         <th>作业</th><th>状态</th><th>卡数</th><th>机器 / 卡号</th>
-        <th>开跑时刻</th><th>还卡时刻</th><th>剩余</th><th>续时</th>
+        <th>开跑时刻</th><th>还卡时刻</th><th>剩余</th><th>续时</th><th>备注</th>
       </tr>
       </thead>
       <tbody id="jobs-body"></tbody>

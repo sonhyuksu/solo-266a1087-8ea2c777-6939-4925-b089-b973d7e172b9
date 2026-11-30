@@ -79,22 +79,51 @@ button.extend { padding: 5px 10px; font-size: 12px; }
 .tag.free { background: #10b981; color: #fff; }
 .tag.busy { background: #f97316; color: #fff; }
 .gpu .meta { color: #52606d; font-size: 12px; margin-top: 3px; }
+.gpu .meta.warn { color: #b91c1c; font-weight: 600; }
+.gpu.isolated { background: #fef2f2; border-color: #fecaca; }
+.tag.isolated { background: #dc2626; color: #fff; }
+
+.gpu-actions { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+button.mini { padding: 4px 10px; font-size: 12px; }
+button.mini.check { background: #0d9488; }
+button.mini.check:hover { background: #0f766e; }
+button.danger-line { background: #fff; color: #b91c1c; border: 1px solid #fca5a5; }
+button.danger-line:hover { background: #fef2f2; }
+
+.health-badge {
+  font-size: 11px; font-weight: 500; padding: 1px 8px; border-radius: 999px; margin-left: 8px;
+}
+.health-badge.ok { background: #dcfce7; color: #15803d; }
+.health-badge.warn { background: #fee2e2; color: #b91c1c; }
+
+.check-line { margin-top: 6px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; }
+.check-tag { padding: 1px 7px; border-radius: 999px; font-size: 11px; }
+.check-tag.checking { background: #e0f2fe; color: #0369a1; }
+.check-tag.passed { background: #dcfce7; color: #15803d; }
+.check-tag.failed { background: #fee2e2; color: #b91c1c; }
 
 .eta {
   font-size: 13px; padding: 8px 12px; border-radius: 8px; margin-bottom: 10px;
   background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
 }
 .eta.empty { background: #f8fafc; color: #64748b; border-color: #e2e8f0; }
+.eta.repair { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
 
 .table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .table th, .table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #edf2f7; }
 .table th { color: #64748b; font-weight: 600; font-size: 12px; }
 .table tr.head td { background: #fefce8; }
+.table tr.repair td { background: #fff7ed; }
 
 .status { padding: 2px 9px; border-radius: 999px; font-size: 12px; }
 .status.running { background: #dbeafe; color: #1d4ed8; }
 .status.waiting { background: #fef3c7; color: #b45309; }
 .status.done { background: #e2e8f0; color: #475569; }
+.status.failed { background: #fee2e2; color: #b91c1c; }
+.status.waiting_repair { background: #ffedd5; color: #c2410c; }
+.failed-row td { color: #7f1d1d; }
+.note { max-width: 220px; }
+.fail-note { color: #b91c1c; font-size: 12px; }
 
 .summary { font-size: 12px; color: #52606d; margin-left: auto; }
 .mono { font-family: ui-monospace, Menlo, Consolas, monospace; }
